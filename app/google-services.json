@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "410569480900",
+    "firebase_url": "https://post8firebase-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "post8firebase",
+    "storage_bucket": "post8firebase.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:410569480900:android:dcc545a164297419ef0791",
+        "android_client_info": {
+          "package_name": "com.trizana.pertemuan8firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHtQy3n6ztHuV_U6Tcf2x2-1MNxVSXJR8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
